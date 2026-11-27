@@ -1,0 +1,6 @@
+LOCAL 12D3KooWSARLCAyPNBetJzv2vYbtcvo62YDqxGY774Kzq3caE6Zk
+DIALING port 9407
+PEER 12D3KooWK8oQYbpxdB7ocbSAGRjfC1bYPuay5WW2hpzCkxxzaXch
+RECV hello from JS
+SENT hello from Nim
+INTEROP_OK

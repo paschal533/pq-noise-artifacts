@@ -1,0 +1,7 @@
+LOCAL 12D3KooWMVXGBqN5yjybc8REKzNgwYLu27XS6QAotvwDvFu3qGt1
+READY 9440
+connection from 127.0.0.1:64626
+PEER 12D3KooWMJmfFeLetD32QyDsmrgGdDSFV2asWcqzvv58svVFtn5D
+SENT hello from Rust
+RECV hello from Python
+INTEROP_OK

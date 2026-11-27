@@ -1,0 +1,8 @@
+LOCAL 12D3KooWJhWLtjoawWZGkXbYYbRuJmrAfLoHM4DR4arpaVTE9MXz
+INF 2026-11-27 10:30:22.133+01:00 TCP transport started                      topics="libp2p tcp" tid=40728 addresses=[/ip4/127.0.0.1/tcp/9433]
+READY 9433
+PEER 12D3KooWPcJd8J4kAGMZ2v5AKPi76y557tPXTpCRmJpiNx4NzVRf
+SENT hello from Nim
+RECV hello from Rust
+INF 2026-11-27 10:30:22.289+01:00 TCP transport stopped                      topics="libp2p tcp" tid=40728 addresses=[/ip4/127.0.0.1/tcp/9433]
+INTEROP_OK

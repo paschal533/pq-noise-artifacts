@@ -1,0 +1,5 @@
+LOCAL 12D3KooWPCgmkzV8x43cqCpuQfXFyHvXumDYcZSX2YaKAwqi3gPE
+PEER 12D3KooWKAbZ2DJ7okhLFzwgvgpqap6xBMLdWsyQ13RPGnQFoS1b
+RECV hello from Rust
+SENT hello from Rust
+INTEROP_OK

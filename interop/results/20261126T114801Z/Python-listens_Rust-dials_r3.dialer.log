@@ -1,0 +1,5 @@
+LOCAL 12D3KooWHHW4tNz2c2JA4pYPghzTHXJkXd2i855wZg7dNuVboMbH
+PEER 12D3KooWAxpEHcBS3KNrHQkJGhX96heBcpsCxeeGH5zqrbZCEUCa
+RECV hello from Python
+SENT hello from Rust
+INTEROP_OK

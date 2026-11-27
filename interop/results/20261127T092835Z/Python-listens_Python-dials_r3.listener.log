@@ -1,0 +1,8 @@
+LOCAL 12D3KooWGLugLumNUxp991RxU5jkuJr87oz5wKGQnEJPnMd25a4u
+BINDING off /noise-mlkem768-hfs/0.2.0
+READY 9417
+post-quantum Noise is falling back to the pure-Python kyber-py ML-KEM-768 backend, because the native one is unavailable (MLKEM768NativeKem requires cryptography>=48.0.0 with its hazmat.primitives.asymmetric.mlkem module). kyber-py's own package metadata states that it is not constant time and must not be used for cryptographic applications, so this peer's ML-KEM decapsulation is exposed to timing side channels and is roughly two orders of magnitude slower. Install a build of cryptography with ML-KEM support (cryptography>=48.0.0 on OpenSSL 3.5.0+, AWS-LC or BoringSSL) to get the native backend back.
+PEER 12D3KooWQgmK8rmspaXpSbdusRMAgh2NWbHf1ifWUJ1cYWR1WnJE
+SENT hello from Python
+RECV hello from Python
+INTEROP_OK

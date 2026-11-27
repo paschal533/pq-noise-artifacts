@@ -1,0 +1,7 @@
+BINDING off /noise-mlkem768-hfs/0.2.0
+LOCAL 12D3KooWPnMvDfYKj8EWmkNibkHJSpjxqXcUK5sVcyWanN2CA1Lo
+READY 9411
+PEER 12D3KooWMBWLzo4qBEDxr8hgEazfmyHdU47TEn6qJmJ587CPGDRY
+SENT hello from JS
+RECV hello from Rust
+INTEROP_OK

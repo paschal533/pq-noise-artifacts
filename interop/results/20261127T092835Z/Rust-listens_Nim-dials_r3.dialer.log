@@ -1,0 +1,6 @@
+LOCAL 12D3KooWNT3LqZQAFSz2U5iW4hMmAVNffiYwgvWdyXVvgNJdK9s4
+DIALING port 9444
+PEER 12D3KooWFuHsmn7CnN7aYL8WeUMAuxTtdKFxoBzgbuqtb7mwWJQV
+RECV hello from Rust
+SENT hello from Nim
+INTEROP_OK

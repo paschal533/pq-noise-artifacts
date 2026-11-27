@@ -1,0 +1,5 @@
+LOCAL 12D3KooWCzEzsFmdnP9Fgyw9zcDxoTiTVqL4PjdCsTfumihbSx3q
+PEER 12D3KooWQQ1Zqy9Yzpo7qEA7j5qSNW2c1CJkjHH24wrRxeYHiF8h
+RECV hello from JS
+SENT hello from Rust
+INTEROP_OK

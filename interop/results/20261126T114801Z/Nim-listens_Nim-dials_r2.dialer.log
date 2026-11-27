@@ -1,0 +1,6 @@
+LOCAL 12D3KooWPq96cce7DjhqsybjdLQ9zS9rP8B3zFtKoYsYUuSKR17t
+DIALING port 9431
+PEER 12D3KooWNnfyqQss3MwiLfCdXbtq8RvGH2NYFY3cyUhGrv7aefCQ
+RECV hello from Nim
+SENT hello from Nim
+INTEROP_OK

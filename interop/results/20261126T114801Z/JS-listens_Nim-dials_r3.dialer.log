@@ -1,0 +1,6 @@
+LOCAL 12D3KooWHgxhXPnTRs4oCzP7m3yk4osRawEEsp2fteGL7zEc2xvc
+DIALING port 9408
+PEER 12D3KooWNqWiqYvcZGXtNFS1J8E7JRr17eSMusVrPfeTGGiQhKus
+RECV hello from JS
+SENT hello from Nim
+INTEROP_OK

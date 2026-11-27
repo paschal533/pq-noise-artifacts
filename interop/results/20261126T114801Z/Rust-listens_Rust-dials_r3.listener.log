@@ -1,0 +1,7 @@
+LOCAL 12D3KooWRiMSTHaqDq2a9P9yz9yTgyMBXYMq1szcci4E3C2x7qgk
+READY 9447
+connection from 127.0.0.1:60234
+PEER 12D3KooWSZcVcSbhujBGVMZKJESFZrzPJdrSJXrzJd7FACBEcuAG
+SENT hello from Rust
+RECV hello from Rust
+INTEROP_OK

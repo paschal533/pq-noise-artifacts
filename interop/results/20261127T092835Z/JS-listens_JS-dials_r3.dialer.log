@@ -1,0 +1,6 @@
+BINDING off /noise-mlkem768-hfs/0.2.0
+LOCAL 12D3KooWGkMMqVtu1TvEQekBJC16T4Ch1avBhYcVPBPv2JaagPTm
+PEER 12D3KooWJy7fHbTh53iq5UdWv63LYUyy9HrrePUZePHTBvyS6HHh
+RECV hello from JS
+SENT hello from JS
+INTEROP_OK
