@@ -181,6 +181,41 @@ handshake adds no IP fragmentation and no additional round trip.
 Msg A carries the 1,184-byte ML-KEM-768 encapsulation key (`e1`); msg B carries the 1,088-byte
 ciphertext plus its 16-byte AEAD tag (`ekem1`). Msg C is identical to classical XX.
 
+## ML-KEM-768 against ML-KEM-1024 (3 December 2026)
+
+What the higher parameter set would cost in this handshake. This is a cost measurement, not a
+suite: the ML-KEM-1024 handshake is the TypeScript ML-KEM-768 handshake (js-libp2p-noise fork at
+`14ecadd`) with its KEM backend replaced, still carrying the 768 Noise protocol name. The name
+changes the initial handshake hash and not the work done. It must not be put on a real wire.
+
+Harness: `mlkem-levels.mjs`, same paired design as `paired-passes.mjs`. Five passes of thirty
+iterations; each iteration measures classical XX and the two hybrid handshakes in rotating order,
+all on `defaultCrypto`. Each pass then runs 100 KEM round trips per parameter set, alternating.
+Node.js v22.17.1, `@noble/post-quantum` in pure JavaScript. Raw output:
+`2026-12-03-mlkem-levels/mlkem-levels-results.json`.
+
+| Quantity | ML-KEM-768 | ML-KEM-1024 |
+|----------|-----------:|------------:|
+| Encapsulation key | 1,184 B | 1,568 B |
+| Ciphertext | 1,088 B | 1,568 B |
+| Msg A, empty payload | 1,216 B | 1,600 B |
+| Msg B, empty payload | 1,200 B | 1,680 B |
+| Handshake total, empty payload | 2,480 B | 3,344 B |
+| Hybrid over classical XX, median of paired ratios (per-pass range) | 1.54x (1.52-1.55) | 1.79x (1.71-1.81) |
+| Over the ML-KEM-768 handshake, same statistic | | 1.16x (1.14-1.21) |
+| KEM round trip over the ML-KEM-768 round trip, median of per-pass ratios (range) | | 1.50x (1.46-1.53) |
+
+Lengths are read off the library's outputs, not typed in from FIPS 203.
+
+- **No absolute latencies are quoted.** In this session the classical median moved between 6.9 ms
+  and 22.1 ms from pass to pass. The paired ratios held through that drift, so the ratios are the
+  result. The per-pass medians are in the JSON for anyone who wants to see the drift.
+- **The 768 column agrees with the September run above** (1.51x there, 1.54x here).
+- **Bytes.** With ML-KEM-768 every handshake message fits in one 1,460-byte TCP segment. With
+  ML-KEM-1024, msg A and msg B each need two. That adds no round trip and is not IP
+  fragmentation, but the one-segment property does not carry over.
+- **The KEM is pure JavaScript**, so the time ratios are near the worst case for the KEM's share.
+
 ## Limitations
 
 - **One machine, one OS, one Node version.** Absolute milliseconds are indicative; the ratios are
@@ -199,4 +234,5 @@ ciphertext plus its 16-byte AEAD tag (`ekem1`). Msg C is identical to classical 
 ```bash
 # from a checkout of the implementation branch, after pnpm build
 node benchmarks/paired-passes.mjs
+node benchmarks/mlkem-levels.mjs
 ```
